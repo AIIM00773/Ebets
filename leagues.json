@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T12:00:00Z",
+  "leagues": [
+    {
+      "id": "premier-league",
+      "name": "Premier League",
+      "country": "England",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "championship",
+      "name": "EFL Championship",
+      "country": "England",
+      "region": "Europe",
+      "level": 2,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "la-liga",
+      "name": "La Liga",
+      "country": "Spain",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "serie-a",
+      "name": "Serie A",
+      "country": "Italy",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "bundesliga",
+      "name": "Bundesliga",
+      "country": "Germany",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "ligue-1",
+      "name": "Ligue 1",
+      "country": "France",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "eredivisie",
+      "name": "Eredivisie",
+      "country": "Netherlands",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "primeira-liga",
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "scottish-premiership",
+      "name": "Scottish Premiership",
+      "country": "Scotland",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "belgian-pro-league",
+      "name": "Belgian Pro League",
+      "country": "Belgium",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "super-lig",
+      "name": "Süper Lig",
+      "country": "Turkey",
+      "region": "Europe",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "brasileirao-serie-a",
+      "name": "Brasileirão Série A",
+      "country": "Brazil",
+      "region": "South America",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "argentine-liga-profesional",
+      "name": "Liga Profesional",
+      "country": "Argentina",
+      "region": "South America",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "mls",
+      "name": "Major League Soccer",
+      "country": "United States / Canada",
+      "region": "North America",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "liga-mx",
+      "name": "Liga MX",
+      "country": "Mexico",
+      "region": "North America",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "saudi-pro-league",
+      "name": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "region": "Asia",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "kenyan-premier-league",
+      "name": "Kenyan Premier League",
+      "country": "Kenya",
+      "region": "Africa",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "south-african-premiership",
+      "name": "South African Premiership",
+      "country": "South Africa",
+      "region": "Africa",
+      "level": 1,
+      "type": "domestic",
+      "active": true
+    },
+    {
+      "id": "uefa-champions-league",
+      "name": "UEFA Champions League",
+      "country": "Europe",
+      "region": "Europe",
+      "level": null,
+      "type": "continental",
+      "active": true
+    },
+    {
+      "id": "uefa-europa-league",
+      "name": "UEFA Europa League",
+      "country": "Europe",
+      "region": "Europe",
+      "level": null,
+      "type": "continental",
+      "active": true
+    },
+    {
+      "id": "uefa-conference-league",
+      "name": "UEFA Conference League",
+      "country": "Europe",
+      "region": "Europe",
+      "level": null,
+      "type": "continental",
+      "active": true
+    },
+    {
+      "id": "copa-libertadores",
+      "name": "Copa Libertadores",
+      "country": "South America",
+      "region": "South America",
+      "level": null,
+      "type": "continental",
+      "active": true
+    },
+    {
+      "id": "caf-champions-league",
+      "name": "CAF Champions League",
+      "country": "Africa",
+      "region": "Africa",
+      "level": null,
+      "type": "continental",
+      "active": true
+    }
+  ]
+}
