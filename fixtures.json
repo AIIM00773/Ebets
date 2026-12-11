@@ -1,7 +1,10 @@
-[
 
 
-
+{
+  "dataCutoff": "2026-12-11",
+  "timezone": "Africa/Nairobi",
+  "matches": [
+    
   {
     "id": "epl-20261212-ful-bre",
     "league": "Premier League",
@@ -170,3 +173,4 @@
   }
   
 ]
+}
