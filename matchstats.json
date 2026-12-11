@@ -1,0 +1,277 @@
+
+{
+  "dataCutoff": "2026-12-11",
+  "timezone": "Africa/Nairobi",
+  "matches": [
+    {
+      "id": "epl-20261212-ful-bre",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff": "18:00",
+      "venue": "Craven Cottage, London",
+      "home": { "name": "Fulham", "short": "FUL" },
+      "away": { "name": "Brentford", "short": "BRE" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 3.06, "draw": 3.53, "away": 2.31, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 2, "d": 7, "l": 5,
+          "last5": ["D", "D", "L", "D", "D"],
+          "gf": 15, "ga": 18,
+          "venue": { "w": 1, "d": 2, "l": 3 }
+        },
+        "away": {
+          "w": 5, "d": 7, "l": 2,
+          "last5": ["L", "W", "W", "D", "D"],
+          "gf": 26, "ga": 13,
+          "venue": { "w": 1, "d": 4, "l": 1 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261212-ips-new",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff": "18:00",
+      "venue": "Portman Road, Ipswich",
+      "home": { "name": "Ipswich Town", "short": "IPS" },
+      "away": { "name": "Newcastle United", "short": "NEW" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 3.53, "draw": 3.66, "away": 2.04, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 3, "d": 3, "l": 8,
+          "last5": ["L", "L", "D", "L", "L"],
+          "gf": 18, "ga": 28,
+          "venue": { "w": 2, "d": 2, "l": 2 }
+        },
+        "away": {
+          "w": 5, "d": 4, "l": 5,
+          "last5": ["D", "D", "W", "W", "L"],
+          "gf": 18, "ga": 20,
+          "venue": { "w": 3, "d": 1, "l": 2 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261212-liv-lee",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff": "18:00",
+      "venue": "Anfield, Liverpool",
+      "home": { "name": "Liverpool", "short": "LIV" },
+      "away": { "name": "Leeds United", "short": "LEE" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 1.82, "draw": 3.81, "away": 4.32, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 7, "d": 4, "l": 3,
+          "last5": ["W", "W", "D", "W", "L"],
+          "gf": 21, "ga": 15,
+          "venue": { "w": 3, "d": 2, "l": 2 }
+        },
+        "away": {
+          "w": 6, "d": 5, "l": 3,
+          "last5": ["W", "W", "W", "L", "W"],
+          "gf": 19, "ga": 12,
+          "venue": { "w": 2, "d": 2, "l": 3 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261212-mci-che",
+      "date": "2026-12-12",
+      "league": "Premier League",
+      "kickoff": "20:30",
+      "venue": "Etihad Stadium, Manchester",
+      "home": { "name": "Manchester City", "short": "MCI" },
+      "away": { "name": "Chelsea", "short": "CHE" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 1.58, "draw": 4.56, "away": 5.16, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 8, "d": 3, "l": 3,
+          "last5": ["L", "D", "D", "W", "D"],
+          "gf": 27, "ga": 17,
+          "venue": { "w": 5, "d": 1, "l": 1 }
+        },
+        "away": {
+          "w": 7, "d": 1, "l": 6,
+          "last5": ["L", "L", "L", "W", "W"],
+          "gf": 27, "ga": 24,
+          "venue": { "w": 2, "d": 0, "l": 4 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261213-ars-bou",
+      "date": "2026-12-13",
+      "league": "Premier League",
+      "kickoff": "17:00",
+      "venue": "Emirates Stadium, London",
+      "home": { "name": "Arsenal", "short": "ARS" },
+      "away": { "name": "Bournemouth", "short": "BOU" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 1.61, "draw": 4.07, "away": 5.52, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 9, "d": 4, "l": 1,
+          "last5": ["W", "D", "D", "D", "D"],
+          "gf": 21, "ga": 11,
+          "venue": { "w": 5, "d": 1, "l": 0 }
+        },
+        "away": {
+          "w": 6, "d": 4, "l": 4,
+          "last5": ["W", "W", "W", "D", "L"],
+          "gf": 20, "ga": 17,
+          "venue": { "w": 3, "d": 1, "l": 2 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261213-bha-eve",
+      "date": "2026-12-13",
+      "league": "Premier League",
+      "kickoff": "17:00",
+      "venue": "Amex Stadium, Brighton",
+      "home": { "name": "Brighton", "short": "BHA" },
+      "away": { "name": "Everton", "short": "EVE" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 1.70, "draw": 4.02, "away": 4.89, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 7, "d": 3, "l": 4,
+          "last5": ["W", "L", "L", "D", "D"],
+          "gf": 26, "ga": 10,
+          "venue": { "w": 4, "d": 1, "l": 1 }
+        },
+        "away": {
+          "w": 4, "d": 6, "l": 4,
+          "last5": ["W", "L", "D", "L", "D"],
+          "gf": 16, "ga": 19,
+          "venue": { "w": 1, "d": 3, "l": 3 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261213-sun-nfo",
+      "date": "2026-12-13",
+      "league": "Premier League",
+      "kickoff": "17:00",
+      "venue": "Stadium of Light, Sunderland",
+      "home": { "name": "Sunderland", "short": "SUN" },
+      "away": { "name": "Nottingham Forest", "short": "NFO" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 3.66, "draw": 3.15, "away": 2.20, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 3, "d": 3, "l": 8,
+          "last5": ["W", "D", "L", "L", "W"],
+          "gf": 10, "ga": 21,
+          "venue": { "w": 2, "d": 1, "l": 3 }
+        },
+        "away": {
+          "w": 3, "d": 5, "l": 6,
+          "last5": ["W", "L", "W", "D", "D"],
+          "gf": 13, "ga": 18,
+          "venue": { "w": 1, "d": 3, "l": 3 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261213-cov-avl",
+      "date": "2026-12-13",
+      "league": "Premier League",
+      "kickoff": "19:30",
+      "venue": "Coventry Building Society Arena, Coventry",
+      "home": { "name": "Coventry City", "short": "COV" },
+      "away": { "name": "Aston Villa", "short": "AVL" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 3.74, "draw": 3.55, "away": 2.02, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 5, "d": 0, "l": 9,
+          "last5": ["L", "W", "L", "W", "L"],
+          "gf": 16, "ga": 27,
+          "venue": { "w": 4, "d": 0, "l": 3 }
+        },
+        "away": {
+          "w": 4, "d": 7, "l": 3,
+          "last5": ["D", "D", "D", "W", "D"],
+          "gf": 21, "ga": 23,
+          "venue": { "w": 2, "d": 3, "l": 1 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261213-cry-mun",
+      "date": "2026-12-13",
+      "league": "Premier League",
+      "kickoff": "22:00",
+      "venue": "Selhurst Park, London",
+      "home": { "name": "Crystal Palace", "short": "CRY" },
+      "away": { "name": "Manchester United", "short": "MUN" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 3.27, "draw": 3.82, "away": 2.11, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 2, "d": 2, "l": 10,
+          "last5": ["L", "L", "L", "L", "D"],
+          "gf": 18, "ga": 35,
+          "venue": { "w": 1, "d": 0, "l": 5 }
+        },
+        "away": {
+          "w": 2, "d": 5, "l": 7,
+          "last5": ["D", "L", "L", "L", "W"],
+          "gf": 18, "ga": 30,
+          "venue": { "w": 0, "d": 3, "l": 4 }
+        }
+      },
+      "h2h": []
+    },
+    {
+      "id": "epl-20261214-hul-tot",
+      "date": "2026-12-14",
+      "league": "Premier League",
+      "kickoff": "23:00",
+      "venue": "MKM Stadium, Hull",
+      "home": { "name": "Hull City", "short": "HUL" },
+      "away": { "name": "Tottenham Hotspur", "short": "TOT" },
+      "odds": [
+        { "bookie": "Betmonitor snapshot", "home": 4.72, "draw": 3.81, "away": 1.76, "updated": "2026-12-11" }
+      ],
+      "form": {
+        "home": {
+          "w": 5, "d": 6, "l": 3,
+          "last5": ["L", "W", "W", "D", "W"],
+          "gf": 19, "ga": 14,
+          "venue": { "w": 2, "d": 5, "l": 0 }
+        },
+        "away": {
+          "w": 5, "d": 5, "l": 4,
+          "last5": ["L", "W", "W", "D", "D"],
+          "gf": 16, "ga": 13,
+          "venue": { "w": 2, "d": 2, "l": 2 }
+        }
+      },
+      "h2h": []
+    }
+  ]
+}
