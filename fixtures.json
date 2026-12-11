@@ -69,24 +69,6 @@
   },
  
   {
-    "id": "lal-20261212-bet-rac",
-    "league": "La Liga",
-    "date": "2026-12-12",
-    "status": "scheduled",
-    "kickoff": "23:00",
-    "venue": "Estadio La Cartuja, Seville",
-    "home": {
-      "name": "Real Betis",
-      "short": "BET"
-    },
-    "away": {
-      "name": "Racing Santander",
-      "short": "RAC"
-    }
-  },
-
-
-  {
     "id": "epl-20261213-ars-bou",
     "league": "Premier League",
     "date": "2026-12-13",
