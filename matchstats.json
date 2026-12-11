@@ -12,7 +12,9 @@
       "home": { "name": "Fulham", "short": "FUL" },
       "away": { "name": "Brentford", "short": "BRE" },
       "odds": [
-        { "bookie": "Betmonitor snapshot", "home": 3.06, "draw": 3.53, "away": 2.31, "updated": "2026-12-11" }
+        { "bookie": "Betmonitor snapshot", "home": 3.06, "draw": 3.53, "away": 2.31, "updated": "2026-12-11" },
+        { "bookie": "Sport Pesa ", "home": 3.16, "draw": 3.63, "away": 2.41, "updated": "2026-12-11" }
+
       ],
       "form": {
         "home": {
