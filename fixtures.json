@@ -1,0 +1,530 @@
+[
+  {
+    "id": "sea-20261211-udi-fro",
+    "league": "Serie A",
+    "date": "2026-12-11",
+    "status": "scheduled",
+    "kickoff": "22:45",
+    "venue": "Stadio Friuli, Udine",
+    "home": {
+      "name": "Udinese",
+      "short": "UDI"
+    },
+    "away": {
+      "name": "Frosinone",
+      "short": "FRO"
+    }
+  },
+  {
+    "id": "lal-20261211-elc-sev",
+    "league": "La Liga",
+    "date": "2026-12-11",
+    "status": "scheduled",
+    "kickoff": "23:00",
+    "venue": "Estadio Martínez Valero, Elche",
+    "home": {
+      "name": "Elche",
+      "short": "ELC"
+    },
+    "away": {
+      "name": "Sevilla",
+      "short": "SEV"
+    }
+  },
+  {
+    "id": "kpl-20261212-mat-nau",
+    "league": "Kenyan Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "13:00",
+    "venue": "Venue TBC",
+    "home": {
+      "name": "Mathare United",
+      "short": "MAT"
+    },
+    "away": {
+      "name": "Nairobi United",
+      "short": "NAU"
+    }
+  },
+  {
+    "id": "kpl-20261212-mig-msf",
+    "league": "Kenyan Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "14:00",
+    "venue": "Venue TBC",
+    "home": {
+      "name": "Migori Youth",
+      "short": "MIG"
+    },
+    "away": {
+      "name": "Murang'a Seal",
+      "short": "MSF"
+    }
+  },
+  {
+    "id": "kpl-20261212-msu-gor",
+    "league": "Kenyan Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "15:00",
+    "venue": "Venue TBC",
+    "home": {
+      "name": "Mara Sugar",
+      "short": "MSU"
+    },
+    "away": {
+      "name": "Gor Mahia",
+      "short": "GOR"
+    }
+  },
+  {
+    "id": "lal-20261212-lev-ala",
+    "league": "La Liga",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "16:00",
+    "venue": "Ciutat de València, Valencia",
+    "home": {
+      "name": "Levante",
+      "short": "LEV"
+    },
+    "away": {
+      "name": "Alavés",
+      "short": "ALA"
+    }
+  },
+  {
+    "id": "sea-20261212-cag-ven",
+    "league": "Serie A",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "17:00",
+    "venue": "Unipol Domus, Cagliari",
+    "home": {
+      "name": "Cagliari",
+      "short": "CAG"
+    },
+    "away": {
+      "name": "Venezia",
+      "short": "VEN"
+    }
+  },
+  {
+    "id": "epl-20261212-ful-bre",
+    "league": "Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "18:00",
+    "venue": "Craven Cottage, London",
+    "home": {
+      "name": "Fulham",
+      "short": "FUL"
+    },
+    "away": {
+      "name": "Brentford",
+      "short": "BRE"
+    }
+  },
+  {
+    "id": "epl-20261212-ips-new",
+    "league": "Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "18:00",
+    "venue": "Portman Road, Ipswich",
+    "home": {
+      "name": "Ipswich Town",
+      "short": "IPS"
+    },
+    "away": {
+      "name": "Newcastle United",
+      "short": "NEW"
+    }
+  },
+  {
+    "id": "epl-20261212-liv-lee",
+    "league": "Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "18:00",
+    "venue": "Anfield, Liverpool",
+    "home": {
+      "name": "Liverpool",
+      "short": "LIV"
+    },
+    "away": {
+      "name": "Leeds United",
+      "short": "LEE"
+    }
+  },
+  {
+    "id": "lal-20261212-vil-ray",
+    "league": "La Liga",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "18:15",
+    "venue": "Estadio de la Cerámica, Villarreal",
+    "home": {
+      "name": "Villarreal",
+      "short": "VIL"
+    },
+    "away": {
+      "name": "Rayo Vallecano",
+      "short": "RAY"
+    }
+  },
+  {
+    "id": "sea-20261212-lec-sas",
+    "league": "Serie A",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "20:00",
+    "venue": "Via del Mare, Lecce",
+    "home": {
+      "name": "Lecce",
+      "short": "LEC"
+    },
+    "away": {
+      "name": "Sassuolo",
+      "short": "SAS"
+    }
+  },
+  {
+    "id": "epl-20261212-mci-che",
+    "league": "Premier League",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "20:30",
+    "venue": "Etihad Stadium, Manchester",
+    "home": {
+      "name": "Manchester City",
+      "short": "MCI"
+    },
+    "away": {
+      "name": "Chelsea",
+      "short": "CHE"
+    }
+  },
+  {
+    "id": "lal-20261212-mal-bar",
+    "league": "La Liga",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "20:30",
+    "venue": "La Rosaleda, Málaga",
+    "home": {
+      "name": "Málaga",
+      "short": "MAL"
+    },
+    "away": {
+      "name": "Barcelona",
+      "short": "BAR"
+    }
+  },
+  {
+    "id": "sea-20261212-com-bol",
+    "league": "Serie A",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "22:45",
+    "venue": "Stadio Sinigaglia, Como",
+    "home": {
+      "name": "Como",
+      "short": "COM"
+    },
+    "away": {
+      "name": "Bologna",
+      "short": "BOL"
+    }
+  },
+  {
+    "id": "lal-20261212-bet-rac",
+    "league": "La Liga",
+    "date": "2026-12-12",
+    "status": "scheduled",
+    "kickoff": "23:00",
+    "venue": "Estadio La Cartuja, Seville",
+    "home": {
+      "name": "Real Betis",
+      "short": "BET"
+    },
+    "away": {
+      "name": "Racing Santander",
+      "short": "RAC"
+    }
+  },
+  {
+    "id": "kpl-20261213-sha-ban",
+    "league": "Kenyan Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "13:00",
+    "venue": "Venue TBC",
+    "home": {
+      "name": "Shabana",
+      "short": "SHA"
+    },
+    "away": {
+      "name": "Bandari",
+      "short": "BAN"
+    }
+  },
+  {
+    "id": "sea-20261213-laz-rom",
+    "league": "Serie A",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "14:30",
+    "venue": "Stadio Olimpico, Rome",
+    "home": {
+      "name": "Lazio",
+      "short": "LAZ"
+    },
+    "away": {
+      "name": "Roma",
+      "short": "ROM"
+    }
+  },
+  {
+    "id": "kpl-20261213-afc-aps",
+    "league": "Kenyan Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "15:00",
+    "venue": "Venue TBC",
+    "home": {
+      "name": "AFC Leopards",
+      "short": "AFC"
+    },
+    "away": {
+      "name": "APS Bomet",
+      "short": "APS"
+    }
+  },
+  {
+    "id": "lal-20261213-atm-val",
+    "league": "La Liga",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "16:00",
+    "venue": "Metropolitano, Madrid",
+    "home": {
+      "name": "Atlético Madrid",
+      "short": "ATM"
+    },
+    "away": {
+      "name": "Valencia",
+      "short": "VAL"
+    }
+  },
+  {
+    "id": "epl-20261213-ars-bou",
+    "league": "Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "17:00",
+    "venue": "Emirates Stadium, London",
+    "home": {
+      "name": "Arsenal",
+      "short": "ARS"
+    },
+    "away": {
+      "name": "Bournemouth",
+      "short": "BOU"
+    }
+  },
+  {
+    "id": "epl-20261213-bha-eve",
+    "league": "Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "17:00",
+    "venue": "Amex Stadium, Brighton",
+    "home": {
+      "name": "Brighton",
+      "short": "BHA"
+    },
+    "away": {
+      "name": "Everton",
+      "short": "EVE"
+    }
+  },
+  {
+    "id": "epl-20261213-sun-nfo",
+    "league": "Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "17:00",
+    "venue": "Stadium of Light, Sunderland",
+    "home": {
+      "name": "Sunderland",
+      "short": "SUN"
+    },
+    "away": {
+      "name": "Nottingham Forest",
+      "short": "NFO"
+    }
+  },
+  {
+    "id": "sea-20261213-int-tor",
+    "league": "Serie A",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "17:00",
+    "venue": "San Siro, Milan",
+    "home": {
+      "name": "Inter",
+      "short": "INT"
+    },
+    "away": {
+      "name": "Torino",
+      "short": "TOR"
+    }
+  },
+  {
+    "id": "lal-20261213-dep-ath",
+    "league": "La Liga",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "18:15",
+    "venue": "Riazor, A Coruña",
+    "home": {
+      "name": "Deportivo La Coruña",
+      "short": "DEP"
+    },
+    "away": {
+      "name": "Athletic Club",
+      "short": "ATH"
+    }
+  },
+  {
+    "id": "epl-20261213-cov-avl",
+    "league": "Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "19:30",
+    "venue": "Coventry Building Society Arena, Coventry",
+    "home": {
+      "name": "Coventry City",
+      "short": "COV"
+    },
+    "away": {
+      "name": "Aston Villa",
+      "short": "AVL"
+    }
+  },
+  {
+    "id": "sea-20261213-par-fio",
+    "league": "Serie A",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "20:00",
+    "venue": "Stadio Ennio Tardini, Parma",
+    "home": {
+      "name": "Parma",
+      "short": "PAR"
+    },
+    "away": {
+      "name": "Fiorentina",
+      "short": "FIO"
+    }
+  },
+  {
+    "id": "lal-20261213-rso-get",
+    "league": "La Liga",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "20:30",
+    "venue": "Reale Arena, San Sebastián",
+    "home": {
+      "name": "Real Sociedad",
+      "short": "RSO"
+    },
+    "away": {
+      "name": "Getafe",
+      "short": "GET"
+    }
+  },
+  {
+    "id": "epl-20261213-cry-mun",
+    "league": "Premier League",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "22:00",
+    "venue": "Selhurst Park, London",
+    "home": {
+      "name": "Crystal Palace",
+      "short": "CRY"
+    },
+    "away": {
+      "name": "Manchester United",
+      "short": "MUN"
+    }
+  },
+  {
+    "id": "sea-20261213-nap-mil",
+    "league": "Serie A",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "22:45",
+    "venue": "Stadio Diego Armando Maradona, Naples",
+    "home": {
+      "name": "Napoli",
+      "short": "NAP"
+    },
+    "away": {
+      "name": "AC Milan",
+      "short": "MIL"
+    }
+  },
+  {
+    "id": "lal-20261213-rma-osa",
+    "league": "La Liga",
+    "date": "2026-12-13",
+    "status": "scheduled",
+    "kickoff": "23:00",
+    "venue": "Santiago Bernabéu, Madrid",
+    "home": {
+      "name": "Real Madrid",
+      "short": "RMA"
+    },
+    "away": {
+      "name": "Osasuna",
+      "short": "OSA"
+    }
+  },
+  {
+    "id": "epl-20261214-hul-tot",
+    "league": "Premier League",
+    "date": "2026-12-14",
+    "status": "scheduled",
+    "kickoff": "23:00",
+    "venue": "MKM Stadium, Hull",
+    "home": {
+      "name": "Hull City",
+      "short": "HUL"
+    },
+    "away": {
+      "name": "Tottenham Hotspur",
+      "short": "TOT"
+    }
+  },
+  {
+    "id": "lal-20261214-esp-cel",
+    "league": "La Liga",
+    "date": "2026-12-14",
+    "status": "scheduled",
+    "kickoff": "23:00",
+    "venue": "RCDE Stadium, Barcelona",
+    "home": {
+      "name": "Espanyol",
+      "short": "ESP"
+    },
+    "away": {
+      "name": "Celta Vigo",
+      "short": "CEL"
+    }
+  }
+]
